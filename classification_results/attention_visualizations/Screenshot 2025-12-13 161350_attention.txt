@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: Screenshot 2025-12-13 161350.png
+================================================================================
+Predicted: advocate (Confidence: 0.6557)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: just wi bie x sub zero sips find in store...
+   Top words:
+      - in: 0.4173
+      - store: 0.2671
+      - find: 0.2061
+      - zero: 0.0426
+      - sips: 0.0213

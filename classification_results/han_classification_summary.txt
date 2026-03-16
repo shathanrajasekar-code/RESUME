@@ -1,0 +1,49 @@
+============================================================
+HAN RESUME CLASSIFICATION SUMMARY
+============================================================
+
+1. advocate_resume.png
+   Category: advocate
+   Confidence: 0.9828 (98.28%)
+   Top 3:
+      1. advocate: 0.9828
+      2. arts: 0.0023
+      3. sales: 0.0020
+
+2. datascience_resume.png
+   Category: data_science
+   Confidence: 0.9987 (99.87%)
+   Top 3:
+      1. data_science: 0.9987
+      2. sap_developer: 0.0001
+      3. consultant: 0.0001
+
+3. data_science_resume.png
+   Category: data_science
+   Confidence: 0.9959 (99.59%)
+   Top 3:
+      1. data_science: 0.9959
+      2. dotnet_developer: 0.0006
+      3. testing: 0.0003
+
+4. python_dev_resume.png
+   Category: python_developer
+   Confidence: 0.9974 (99.74%)
+   Top 3:
+      1. python_developer: 0.9974
+      2. etl_developer: 0.0003
+      3. java_developer: 0.0003
+
+5. python_resume.png
+   Category: python_developer
+   Confidence: 0.9979 (99.79%)
+   Top 3:
+      1. python_developer: 0.9979
+      2. advocate: 0.0002
+      3. web_designing: 0.0002
+
+6. Screenshot 2025-12-13 161350.png
+   Category: NOT_A_RESUME
+   Confidence: 0.0000 (0.00%)
+   Top 3:
+

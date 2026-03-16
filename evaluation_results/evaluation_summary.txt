@@ -1,0 +1,68 @@
+============================================================
+HAN MODEL EVALUATION SUMMARY
+============================================================
+
+Total Samples: 185
+Categories: 37
+Samples per Category: 5
+
+------------------------------------------------------------
+OVERALL METRICS
+------------------------------------------------------------
+Accuracy:          0.9784 (97.84%)
+Weighted Precision: 0.9811
+Weighted Recall:    0.9784
+Weighted F1-Score:  0.9782
+
+Macro Precision:    0.9811
+Macro Recall:       0.9784
+Macro F1-Score:     0.9782
+
+Correct Predictions:   181 (97.84%)
+Incorrect Predictions: 4 (2.16%)
+
+Average Confidence: 0.9811 (98.11%)
+
+------------------------------------------------------------
+PER-CATEGORY METRICS
+------------------------------------------------------------
+
+Category                       Precision    Recall       F1-Score     Support   
+--------------------------------------------------------------------------------
+accountant                     1.0000       1.0000       1.0000       5         
+advocate                       0.8000       0.8000       0.8000       5         
+agricultural                   1.0000       0.8000       0.8889       5         
+apparel                        1.0000       1.0000       1.0000       5         
+architects                     1.0000       1.0000       1.0000       5         
+arts                           1.0000       1.0000       1.0000       5         
+aviation                       1.0000       1.0000       1.0000       5         
+building_construction          1.0000       1.0000       1.0000       5         
+business_analyst               0.8333       1.0000       0.9091       5         
+civil_engineer                 1.0000       1.0000       1.0000       5         
+consultant                     1.0000       0.8000       0.8889       5         
+data_science                   1.0000       1.0000       1.0000       5         
+database                       1.0000       1.0000       1.0000       5         
+devops_engineer                1.0000       1.0000       1.0000       5         
+digital_media                  1.0000       1.0000       1.0000       5         
+dotnet_developer               1.0000       1.0000       1.0000       5         
+education                      1.0000       1.0000       1.0000       5         
+electrical_engineering         1.0000       1.0000       1.0000       5         
+etl_developer                  1.0000       1.0000       1.0000       5         
+finance                        1.0000       1.0000       1.0000       5         
+food_beverages                 1.0000       1.0000       1.0000       5         
+health_fitness                 1.0000       1.0000       1.0000       5         
+hr                             1.0000       1.0000       1.0000       5         
+information_technology         1.0000       0.8000       0.8889       5         
+java_developer                 1.0000       1.0000       1.0000       5         
+management                     0.8333       1.0000       0.9091       5         
+mechanical_engineer            1.0000       1.0000       1.0000       5         
+network_security_engineer      1.0000       1.0000       1.0000       5         
+operations_manager             1.0000       1.0000       1.0000       5         
+pmo                            1.0000       1.0000       1.0000       5         
+public_relations               1.0000       1.0000       1.0000       5         
+python_developer               1.0000       1.0000       1.0000       5         
+sales                          1.0000       1.0000       1.0000       5         
+sap_developer                  1.0000       1.0000       1.0000       5         
+sql_developer                  1.0000       1.0000       1.0000       5         
+testing                        0.8333       1.0000       0.9091       5         
+web_designing                  1.0000       1.0000       1.0000       5         

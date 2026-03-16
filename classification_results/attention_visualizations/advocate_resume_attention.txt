@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: advocate_resume.png
+================================================================================
+Predicted: advocate (Confidence: 0.9828)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: experience present education skills karissa bartell klein center new york ny phone friesen hilll and...
+   Top words:
+      - advocate: 0.8584
+      - understanding: 0.0595
+      - ordering: 0.0229
+      - board: 0.0094
+      - ma: 0.0055

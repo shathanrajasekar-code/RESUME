@@ -1,0 +1,11 @@
+{
+  "vocab_size": 27462,
+  "max_seq_length": 500,
+  "embedding_dim": 128,
+  "hidden_size": 128,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "best_accuracy": 0.905,
+  "num_train_samples": 3200,
+  "num_test_samples": 800
+}

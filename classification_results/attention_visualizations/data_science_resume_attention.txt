@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: data_science_resume.png
+================================================================================
+Predicted: data_science (Confidence: 0.9959)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: diana dawa data scientist diana novoresume com q palo alto ca in linkedin com in diana dawa work exp...
+   Top words:
+      - scientist: 0.2813
+      - data: 0.2183
+      - scientist: 0.1198
+      - palo: 0.1025
+      - data: 0.0686

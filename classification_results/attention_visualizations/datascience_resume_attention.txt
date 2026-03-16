@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: datascience_resume.png
+================================================================================
+Predicted: data_science (Confidence: 0.9987)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: resume objective data scientist with years of experience executing data driven solutions to increase...
+   Top words:
+      - scientist: 0.2677
+      - data: 0.1974
+      - data: 0.1296
+      - data: 0.1044
+      - scientist: 0.0620

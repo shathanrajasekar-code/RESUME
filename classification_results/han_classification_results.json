@@ -1,0 +1,235 @@
+[
+  {
+    "filename": "advocate_resume.png",
+    "predicted_category": "advocate",
+    "confidence": 0.9828207492828369,
+    "is_likely_resume": true,
+    "stage1_detection": {
+      "verdict": "RESUME",
+      "confidence": 0.9899206161499023,
+      "score": "2/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (99.0% ≥ 75%)",
+        "✓ Keywords: 5 resume-related terms found (1.5% density)",
+        "Both checks passed - LIKELY A RESUME"
+      ],
+      "features": {
+        "probability": 0.9899206161499023,
+        "threshold": 0.75,
+        "text_length": 2407,
+        "keyword_matches": 5,
+        "keyword_density": 0.015015015015015015,
+        "bilstm_pass": true,
+        "keyword_pass": true
+      }
+    },
+    "warning": null,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.9828207492828369
+      },
+      {
+        "category": "arts",
+        "confidence": 0.002342222025617957
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0019637919031083584
+      }
+    ],
+    "extracted_text": "EXPERIENCE\n06/2020 — present\n\n07/2017 — 02/2020\n\nEDUCATION\n\nSKILLS\n\nKarissa Bartell\n\n829 Klein Center, New York, NY @ Phone: +1 (555) 875 1422\n\nFRIESEN, HILLL AND LEGROS Boston, MA\nAdvocate\n\nUnderstanding of board substrates, lead times and board ordering processes\nBasic knowledge of printing, cutting, and finishing operations\n\nMinimal Supervisory or Peer Guidance needed within the listed above requirements\nExperience with high volume calls\n\nStrong communication skills- grammar\n\nAble to respond ..."
+  },
+  {
+    "filename": "datascience_resume.png",
+    "predicted_category": "data_science",
+    "confidence": 0.9987310767173767,
+    "is_likely_resume": true,
+    "stage1_detection": {
+      "verdict": "RESUME",
+      "confidence": 0.9880260825157166,
+      "score": "2/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (98.8% ≥ 75%)",
+        "✓ Keywords: 4 resume-related terms found (2.0% density)",
+        "Both checks passed - LIKELY A RESUME"
+      ],
+      "features": {
+        "probability": 0.9880260825157166,
+        "threshold": 0.75,
+        "text_length": 1450,
+        "keyword_matches": 4,
+        "keyword_density": 0.019704433497536946,
+        "bilstm_pass": true,
+        "keyword_pass": true
+      }
+    },
+    "warning": null,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9987310767173767
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.00011319651821395382
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.00011044638085877523
+      }
+    ],
+    "extracted_text": "RESUME OBJECTIVE\n\nData Scientist with 5+ years of experience executing data-driven solutions to increase efficiency,\naccuracy, and utility of internal data processing. Experienced at creating data regression models,\nusing predictive data modeling, and analyzing data mining algorithms to deliver insights and\nimplement action-oriented solutions to complex business problems.\n\n‘SKILLS\n\nDATA SCIENTIST\nMicrosoft, Tucson, AZ / September 2015 - Present\n* Conduct data regression analyses of the relations..."
+  },
+  {
+    "filename": "data_science_resume.png",
+    "predicted_category": "data_science",
+    "confidence": 0.9959341287612915,
+    "is_likely_resume": true,
+    "stage1_detection": {
+      "verdict": "RESUME",
+      "confidence": 0.9881832003593445,
+      "score": "2/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (98.8% ≥ 75%)",
+        "✓ Keywords: 11 resume-related terms found (2.5% density)",
+        "Both checks passed - LIKELY A RESUME"
+      ],
+      "features": {
+        "probability": 0.9881832003593445,
+        "threshold": 0.75,
+        "text_length": 3298,
+        "keyword_matches": 11,
+        "keyword_density": 0.024943310657596373,
+        "bilstm_pass": true,
+        "keyword_pass": true
+      }
+    },
+    "warning": null,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9959341287612915
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0005774235469289124
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0002959600242320448
+      }
+    ],
+    "extracted_text": "Diana Dawa\n\nData Scientist\n\ndiana@novoresume.com\nQ Palo Alto, CA\n\nin. linkedin.com/in/diana.dawa\n\nWORK EXPERIENCE\n\nData Scientist\nFuture Energy Ltd.\n06/2018 - Present Palo Alto, CA\n\n- Develop action plans to mitigate risks in decision making\nwhile increasing profitability by leveraging data science.\n\n- Drive the interaction and partnership between the managers\nto ensure active cooperation in identifying as well as defining\nanalytical needs, and generating the pull-through of insights\nwith the bu..."
+  },
+  {
+    "filename": "python_dev_resume.png",
+    "predicted_category": "python_developer",
+    "confidence": 0.9974468946456909,
+    "is_likely_resume": true,
+    "stage1_detection": {
+      "verdict": "RESUME",
+      "confidence": 0.989227294921875,
+      "score": "2/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (98.9% ≥ 75%)",
+        "✓ Keywords: 11 resume-related terms found (2.7% density)",
+        "Both checks passed - LIKELY A RESUME"
+      ],
+      "features": {
+        "probability": 0.989227294921875,
+        "threshold": 0.75,
+        "text_length": 2896,
+        "keyword_matches": 11,
+        "keyword_density": 0.027227722772277228,
+        "bilstm_pass": true,
+        "keyword_pass": true
+      }
+    },
+    "warning": null,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9974468946456909
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.00028778251726180315
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00027374475030228496
+      }
+    ],
+    "extracted_text": "First Last\nPython Developer\n\nCertified Python Developer offering 6 years of extensive experience and exceptional\nanalytical and critical thinking skills. Delivers a proactive approach, great work ethic,\nand the ability to function well in fast-paced/deadline-driven team environments.\n\nEXPERIENCE\n\nGrowthsi, New York, NY\n\nCertified Python Developer\n\nJanuary 2020 - Present\n\ne Developed web application back end components while communicating\nwith 30+ clients to identify their needs/goals and work on..."
+  },
+  {
+    "filename": "python_resume.png",
+    "predicted_category": "python_developer",
+    "confidence": 0.997947633266449,
+    "is_likely_resume": true,
+    "stage1_detection": {
+      "verdict": "RESUME",
+      "confidence": 0.9884916543960571,
+      "score": "2/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (98.8% ≥ 75%)",
+        "✓ Keywords: 7 resume-related terms found (2.0% density)",
+        "Both checks passed - LIKELY A RESUME"
+      ],
+      "features": {
+        "probability": 0.9884916543960571,
+        "threshold": 0.75,
+        "text_length": 2598,
+        "keyword_matches": 7,
+        "keyword_density": 0.0196078431372549,
+        "bilstm_pass": true,
+        "keyword_pass": true
+      }
+    },
+    "warning": null,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.997947633266449
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00017862692766357213
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.00015613212599419057
+      }
+    ],
+    "extracted_text": "Kennedy Klekamp\n\nPython Developer\n\n& Profile\n\nPython Developer with 1 year of experience in designing, developing,\nand implementing software solutions using Python programming\nlanguage. Proficient in creating web applications, integrating APIs,\n\nand leveraging data analysis libraries. Adept at working in agile\nenvironments, collaborating with cross-functional teams, and adapting to\nnew technologies. Highly skilled in problem-solving, critical thinking, and\ntime management. Committed to deliverin..."
+  },
+  {
+    "filename": "Screenshot 2025-12-13 161350.png",
+    "predicted_category": "NOT_A_RESUME",
+    "confidence": 0.0,
+    "is_likely_resume": false,
+    "stage1_detection": {
+      "verdict": "NOT A RESUME",
+      "confidence": 0.9844373464584351,
+      "score": "1/2",
+      "reasons": [
+        "✓ BiLSTM: RESUME (98.4% ≥ 75%)",
+        "✗ Keywords: Only 0 resume terms found (need ≥3)",
+        "One or more checks failed - REJECTED for safety"
+      ],
+      "features": {
+        "probability": 0.9844373464584351,
+        "threshold": 0.75,
+        "text_length": 47,
+        "keyword_matches": 0,
+        "keyword_density": 0.0,
+        "bilstm_pass": true,
+        "keyword_pass": false
+      }
+    },
+    "warning": "Stage 1 Rejected: Not a resume (confidence: 98.44%)",
+    "top_3_predictions": [],
+    "extracted_text": "JUST wi bie x\n- SUB-ZERO SIPS:\n\nFIND IN STORE\n\n..."
+  }
+]

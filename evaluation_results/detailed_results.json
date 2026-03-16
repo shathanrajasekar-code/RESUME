@@ -1,0 +1,3887 @@
+[
+  {
+    "filename": "Image_6.json",
+    "ground_truth": "accountant",
+    "predicted": "accountant",
+    "confidence": 0.9971342086791992,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "accountant",
+        "confidence": 0.9971342086791992
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00027608321397565305
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0002468170423526317
+      }
+    ]
+  },
+  {
+    "filename": "Image_19.json",
+    "ground_truth": "accountant",
+    "predicted": "accountant",
+    "confidence": 0.992174506187439,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "accountant",
+        "confidence": 0.992174506187439
+      },
+      {
+        "category": "management",
+        "confidence": 0.0012567134108394384
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0008779558702372015
+      }
+    ]
+  },
+  {
+    "filename": "Image_11.json",
+    "ground_truth": "accountant",
+    "predicted": "accountant",
+    "confidence": 0.9960165619850159,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "accountant",
+        "confidence": 0.9960165619850159
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.0012261936208233237
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00028632921748794615
+      }
+    ]
+  },
+  {
+    "filename": "Image_72.json",
+    "ground_truth": "accountant",
+    "predicted": "accountant",
+    "confidence": 0.9985541701316833,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "accountant",
+        "confidence": 0.9985541701316833
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.00016095010505523533
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00013898299948778003
+      }
+    ]
+  },
+  {
+    "filename": "Image_31.json",
+    "ground_truth": "accountant",
+    "predicted": "accountant",
+    "confidence": 0.9957503080368042,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "accountant",
+        "confidence": 0.9957503080368042
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.00036385879502631724
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0003257409844081849
+      }
+    ]
+  },
+  {
+    "filename": "Image_34.json",
+    "ground_truth": "advocate",
+    "predicted": "advocate",
+    "confidence": 0.9933837056159973,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.9933837056159973
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0009186293464154005
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0006877454579807818
+      }
+    ]
+  },
+  {
+    "filename": "Image_3.json",
+    "ground_truth": "advocate",
+    "predicted": "advocate",
+    "confidence": 0.991837203502655,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.991837203502655
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0012034403625875711
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.000879212748259306
+      }
+    ]
+  },
+  {
+    "filename": "Image_16.json",
+    "ground_truth": "advocate",
+    "predicted": "business_analyst",
+    "confidence": 0.8820620775222778,
+    "correct": false,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.8820620775222778
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0516606830060482
+      },
+      {
+        "category": "architects",
+        "confidence": 0.01321323961019516
+      }
+    ]
+  },
+  {
+    "filename": "Image_12.json",
+    "ground_truth": "advocate",
+    "predicted": "advocate",
+    "confidence": 0.992577850818634,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.992577850818634
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.001921173301525414
+      },
+      {
+        "category": "database",
+        "confidence": 0.00048496926319785416
+      }
+    ]
+  },
+  {
+    "filename": "Image_91.json",
+    "ground_truth": "advocate",
+    "predicted": "advocate",
+    "confidence": 0.9937976002693176,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.9937976002693176
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0008169864886440337
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.00039342636591754854
+      }
+    ]
+  },
+  {
+    "filename": "Image_25.json",
+    "ground_truth": "agricultural",
+    "predicted": "agricultural",
+    "confidence": 0.9969565868377686,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "agricultural",
+        "confidence": 0.9969565868377686
+      },
+      {
+        "category": "building_construction",
+        "confidence": 0.0005544201121665537
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00022470596013590693
+      }
+    ]
+  },
+  {
+    "filename": "Image_8.json",
+    "ground_truth": "agricultural",
+    "predicted": "agricultural",
+    "confidence": 0.9950904846191406,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "agricultural",
+        "confidence": 0.9950904846191406
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.0005218348233029246
+      },
+      {
+        "category": "accountant",
+        "confidence": 0.000500085239764303
+      }
+    ]
+  },
+  {
+    "filename": "Image_16.json",
+    "ground_truth": "agricultural",
+    "predicted": "agricultural",
+    "confidence": 0.9884125590324402,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "agricultural",
+        "confidence": 0.9884125590324402
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0014732711715623736
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.001295986003242433
+      }
+    ]
+  },
+  {
+    "filename": "Image_12.json",
+    "ground_truth": "agricultural",
+    "predicted": "agricultural",
+    "confidence": 0.9894258975982666,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "agricultural",
+        "confidence": 0.9894258975982666
+      },
+      {
+        "category": "building_construction",
+        "confidence": 0.002506259363144636
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0012175212614238262
+      }
+    ]
+  },
+  {
+    "filename": "Image_5.json",
+    "ground_truth": "agricultural",
+    "predicted": "testing",
+    "confidence": 0.7678884863853455,
+    "correct": false,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.7678884863853455
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.05929682403802872
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.05904620140790939
+      }
+    ]
+  },
+  {
+    "filename": "Image_36.json",
+    "ground_truth": "apparel",
+    "predicted": "apparel",
+    "confidence": 0.9962853193283081,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "apparel",
+        "confidence": 0.9962853193283081
+      },
+      {
+        "category": "health_fitness",
+        "confidence": 0.0007812399999238551
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00036121896118856966
+      }
+    ]
+  },
+  {
+    "filename": "Image_70.json",
+    "ground_truth": "apparel",
+    "predicted": "apparel",
+    "confidence": 0.997884213924408,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "apparel",
+        "confidence": 0.997884213924408
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.00034565487294457853
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0002428418811177835
+      }
+    ]
+  },
+  {
+    "filename": "Image_78.json",
+    "ground_truth": "apparel",
+    "predicted": "apparel",
+    "confidence": 0.9970667958259583,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "apparel",
+        "confidence": 0.9970667958259583
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0005684320349246264
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.00044658780097961426
+      }
+    ]
+  },
+  {
+    "filename": "Image_14.json",
+    "ground_truth": "apparel",
+    "predicted": "apparel",
+    "confidence": 0.9978147745132446,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "apparel",
+        "confidence": 0.9978147745132446
+      },
+      {
+        "category": "management",
+        "confidence": 0.00039716699393466115
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00034053248236887157
+      }
+    ]
+  },
+  {
+    "filename": "Image_75.json",
+    "ground_truth": "apparel",
+    "predicted": "apparel",
+    "confidence": 0.9952191710472107,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "apparel",
+        "confidence": 0.9952191710472107
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0006781431147828698
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0006534738349728286
+      }
+    ]
+  },
+  {
+    "filename": "Image_26.json",
+    "ground_truth": "architects",
+    "predicted": "architects",
+    "confidence": 0.9963688850402832,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "architects",
+        "confidence": 0.9963688850402832
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0010147668654099107
+      },
+      {
+        "category": "education",
+        "confidence": 0.00032658243435434997
+      }
+    ]
+  },
+  {
+    "filename": "Image_73.json",
+    "ground_truth": "architects",
+    "predicted": "architects",
+    "confidence": 0.9950140118598938,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "architects",
+        "confidence": 0.9950140118598938
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0006774784415028989
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0003498846781440079
+      }
+    ]
+  },
+  {
+    "filename": "Image_7.json",
+    "ground_truth": "architects",
+    "predicted": "architects",
+    "confidence": 0.9959360361099243,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "architects",
+        "confidence": 0.9959360361099243
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0006664131651632488
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0003828721819445491
+      }
+    ]
+  },
+  {
+    "filename": "Image_72.json",
+    "ground_truth": "architects",
+    "predicted": "architects",
+    "confidence": 0.9949864149093628,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "architects",
+        "confidence": 0.9949864149093628
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0008862314862199128
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0004009743279311806
+      }
+    ]
+  },
+  {
+    "filename": "Image_57.json",
+    "ground_truth": "architects",
+    "predicted": "architects",
+    "confidence": 0.9952797889709473,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "architects",
+        "confidence": 0.9952797889709473
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0007389944512397051
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0005218663718551397
+      }
+    ]
+  },
+  {
+    "filename": "Image_74.json",
+    "ground_truth": "arts",
+    "predicted": "arts",
+    "confidence": 0.9963441491127014,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "arts",
+        "confidence": 0.9963441491127014
+      },
+      {
+        "category": "education",
+        "confidence": 0.00038892010343261063
+      },
+      {
+        "category": "digital_media",
+        "confidence": 0.0003811075584962964
+      }
+    ]
+  },
+  {
+    "filename": "Image_29.json",
+    "ground_truth": "arts",
+    "predicted": "arts",
+    "confidence": 0.9910476803779602,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "arts",
+        "confidence": 0.9910476803779602
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0015071220695972443
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.0010552590247243643
+      }
+    ]
+  },
+  {
+    "filename": "Image_80.json",
+    "ground_truth": "arts",
+    "predicted": "arts",
+    "confidence": 0.9954158067703247,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "arts",
+        "confidence": 0.9954158067703247
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.0007157250074669719
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0003971607075072825
+      }
+    ]
+  },
+  {
+    "filename": "Image_38.json",
+    "ground_truth": "arts",
+    "predicted": "arts",
+    "confidence": 0.9956094622612,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "arts",
+        "confidence": 0.9956094622612
+      },
+      {
+        "category": "education",
+        "confidence": 0.0006892264937050641
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.00037629090365953743
+      }
+    ]
+  },
+  {
+    "filename": "Image_1.json",
+    "ground_truth": "arts",
+    "predicted": "arts",
+    "confidence": 0.9970554113388062,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "arts",
+        "confidence": 0.9970554113388062
+      },
+      {
+        "category": "architects",
+        "confidence": 0.00034140906063839793
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0003194552846252918
+      }
+    ]
+  },
+  {
+    "filename": "Image_95.json",
+    "ground_truth": "aviation",
+    "predicted": "aviation",
+    "confidence": 0.9943879246711731,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "aviation",
+        "confidence": 0.9943879246711731
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0009339031530544162
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.00048730752314440906
+      }
+    ]
+  },
+  {
+    "filename": "Image_23.json",
+    "ground_truth": "aviation",
+    "predicted": "aviation",
+    "confidence": 0.9949823021888733,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "aviation",
+        "confidence": 0.9949823021888733
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.0010166229913011193
+      },
+      {
+        "category": "testing",
+        "confidence": 0.00048631627578288317
+      }
+    ]
+  },
+  {
+    "filename": "Image_87.json",
+    "ground_truth": "aviation",
+    "predicted": "aviation",
+    "confidence": 0.995566189289093,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "aviation",
+        "confidence": 0.995566189289093
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0008722229395061731
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.0008299394976347685
+      }
+    ]
+  },
+  {
+    "filename": "Image_53.json",
+    "ground_truth": "aviation",
+    "predicted": "aviation",
+    "confidence": 0.9915950894355774,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "aviation",
+        "confidence": 0.9915950894355774
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0014366297982633114
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0006776761147193611
+      }
+    ]
+  },
+  {
+    "filename": "Image_47.json",
+    "ground_truth": "aviation",
+    "predicted": "aviation",
+    "confidence": 0.9918920993804932,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "aviation",
+        "confidence": 0.9918920993804932
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0008870245655998588
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0008215540437959135
+      }
+    ]
+  },
+  {
+    "filename": "Image_35.json",
+    "ground_truth": "building_construction",
+    "predicted": "building_construction",
+    "confidence": 0.9959884285926819,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "building_construction",
+        "confidence": 0.9959884285926819
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.00035146664595231414
+      },
+      {
+        "category": "management",
+        "confidence": 0.0003359448164701462
+      }
+    ]
+  },
+  {
+    "filename": "Image_23.json",
+    "ground_truth": "building_construction",
+    "predicted": "building_construction",
+    "confidence": 0.9963117241859436,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "building_construction",
+        "confidence": 0.9963117241859436
+      },
+      {
+        "category": "management",
+        "confidence": 0.0006071266834624112
+      },
+      {
+        "category": "food_beverages",
+        "confidence": 0.0003407382173463702
+      }
+    ]
+  },
+  {
+    "filename": "Image_29.json",
+    "ground_truth": "building_construction",
+    "predicted": "building_construction",
+    "confidence": 0.9824364185333252,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "building_construction",
+        "confidence": 0.9824364185333252
+      },
+      {
+        "category": "management",
+        "confidence": 0.011073431000113487
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0009069320512935519
+      }
+    ]
+  },
+  {
+    "filename": "Image_85.json",
+    "ground_truth": "building_construction",
+    "predicted": "building_construction",
+    "confidence": 0.9909409880638123,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "building_construction",
+        "confidence": 0.9909409880638123
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00245060701854527
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.001319045084528625
+      }
+    ]
+  },
+  {
+    "filename": "Image_39.json",
+    "ground_truth": "building_construction",
+    "predicted": "building_construction",
+    "confidence": 0.9954394698143005,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "building_construction",
+        "confidence": 0.9954394698143005
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.000881087442394346
+      },
+      {
+        "category": "management",
+        "confidence": 0.0006715279305353761
+      }
+    ]
+  },
+  {
+    "filename": "Image_15.json",
+    "ground_truth": "business_analyst",
+    "predicted": "business_analyst",
+    "confidence": 0.9986498951911926,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.9986498951911926
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.00020000185759272426
+      },
+      {
+        "category": "operations_manager",
+        "confidence": 0.00011367606202838942
+      }
+    ]
+  },
+  {
+    "filename": "Image_14.json",
+    "ground_truth": "business_analyst",
+    "predicted": "business_analyst",
+    "confidence": 0.9940265417098999,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.9940265417098999
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.00084529077867046
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0005048027378506958
+      }
+    ]
+  },
+  {
+    "filename": "Image_46.json",
+    "ground_truth": "business_analyst",
+    "predicted": "business_analyst",
+    "confidence": 0.9983319640159607,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.9983319640159607
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.00014231614477466792
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.00013200481771491468
+      }
+    ]
+  },
+  {
+    "filename": "Image_42.json",
+    "ground_truth": "business_analyst",
+    "predicted": "business_analyst",
+    "confidence": 0.9979076385498047,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.9979076385498047
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0003480097802821547
+      },
+      {
+        "category": "education",
+        "confidence": 0.0002290605043526739
+      }
+    ]
+  },
+  {
+    "filename": "Image_72.json",
+    "ground_truth": "business_analyst",
+    "predicted": "business_analyst",
+    "confidence": 0.9976488947868347,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "business_analyst",
+        "confidence": 0.9976488947868347
+      },
+      {
+        "category": "management",
+        "confidence": 0.00026496281498111784
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.00023225112818181515
+      }
+    ]
+  },
+  {
+    "filename": "Image_25.json",
+    "ground_truth": "civil_engineer",
+    "predicted": "civil_engineer",
+    "confidence": 0.9966046810150146,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "civil_engineer",
+        "confidence": 0.9966046810150146
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0005174432881176472
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.00031331050558947027
+      }
+    ]
+  },
+  {
+    "filename": "Image_11.json",
+    "ground_truth": "civil_engineer",
+    "predicted": "civil_engineer",
+    "confidence": 0.9964010715484619,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "civil_engineer",
+        "confidence": 0.9964010715484619
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0004440425254870206
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.00040956749580800533
+      }
+    ]
+  },
+  {
+    "filename": "Image_43.json",
+    "ground_truth": "civil_engineer",
+    "predicted": "civil_engineer",
+    "confidence": 0.9979091286659241,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "civil_engineer",
+        "confidence": 0.9979091286659241
+      },
+      {
+        "category": "finance",
+        "confidence": 0.0005082315183244646
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0001985088165383786
+      }
+    ]
+  },
+  {
+    "filename": "Image_49.json",
+    "ground_truth": "civil_engineer",
+    "predicted": "civil_engineer",
+    "confidence": 0.9978380799293518,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "civil_engineer",
+        "confidence": 0.9978380799293518
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.00022333026572596282
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00019208516459912062
+      }
+    ]
+  },
+  {
+    "filename": "Image_16.json",
+    "ground_truth": "civil_engineer",
+    "predicted": "civil_engineer",
+    "confidence": 0.9887188673019409,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "civil_engineer",
+        "confidence": 0.9887188673019409
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.001831443514674902
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0011742714559659362
+      }
+    ]
+  },
+  {
+    "filename": "Image_40.json",
+    "ground_truth": "consultant",
+    "predicted": "consultant",
+    "confidence": 0.9941919445991516,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "consultant",
+        "confidence": 0.9941919445991516
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0017329574329778552
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0008978353580459952
+      }
+    ]
+  },
+  {
+    "filename": "Image_13.json",
+    "ground_truth": "consultant",
+    "predicted": "consultant",
+    "confidence": 0.951012909412384,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "consultant",
+        "confidence": 0.951012909412384
+      },
+      {
+        "category": "sales",
+        "confidence": 0.026437072083353996
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.005318195093423128
+      }
+    ]
+  },
+  {
+    "filename": "Image_56.json",
+    "ground_truth": "consultant",
+    "predicted": "consultant",
+    "confidence": 0.9747042655944824,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "consultant",
+        "confidence": 0.9747042655944824
+      },
+      {
+        "category": "management",
+        "confidence": 0.013061699457466602
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.0020765995141118765
+      }
+    ]
+  },
+  {
+    "filename": "Image_32.json",
+    "ground_truth": "consultant",
+    "predicted": "consultant",
+    "confidence": 0.9156287908554077,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "consultant",
+        "confidence": 0.9156287908554077
+      },
+      {
+        "category": "management",
+        "confidence": 0.043218400329351425
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.006735467351973057
+      }
+    ]
+  },
+  {
+    "filename": "Image_61.json",
+    "ground_truth": "consultant",
+    "predicted": "management",
+    "confidence": 0.6883826851844788,
+    "correct": false,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.6883826851844788
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0669126957654953
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.04672549292445183
+      }
+    ]
+  },
+  {
+    "filename": "Image_60.json",
+    "ground_truth": "data_science",
+    "predicted": "data_science",
+    "confidence": 0.9967913031578064,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9967913031578064
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0007485658279620111
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00023037174833007157
+      }
+    ]
+  },
+  {
+    "filename": "Image_39.json",
+    "ground_truth": "data_science",
+    "predicted": "data_science",
+    "confidence": 0.9979117512702942,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9979117512702942
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.00023729406530037522
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.00019104534294456244
+      }
+    ]
+  },
+  {
+    "filename": "Image_55.json",
+    "ground_truth": "data_science",
+    "predicted": "data_science",
+    "confidence": 0.9964101910591125,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9964101910591125
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0004571712634060532
+      },
+      {
+        "category": "education",
+        "confidence": 0.00036990895750932395
+      }
+    ]
+  },
+  {
+    "filename": "Image_22.json",
+    "ground_truth": "data_science",
+    "predicted": "data_science",
+    "confidence": 0.9974744915962219,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9974744915962219
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0005877966759726405
+      },
+      {
+        "category": "testing",
+        "confidence": 0.00022318417904898524
+      }
+    ]
+  },
+  {
+    "filename": "Image_70.json",
+    "ground_truth": "data_science",
+    "predicted": "data_science",
+    "confidence": 0.9982743263244629,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "data_science",
+        "confidence": 0.9982743263244629
+      },
+      {
+        "category": "testing",
+        "confidence": 0.00017186022887472063
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.00016052612045314163
+      }
+    ]
+  },
+  {
+    "filename": "Image_14.json",
+    "ground_truth": "database",
+    "predicted": "database",
+    "confidence": 0.9948650002479553,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "database",
+        "confidence": 0.9948650002479553
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0006094213458709419
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0005595018737949431
+      }
+    ]
+  },
+  {
+    "filename": "Image_12.json",
+    "ground_truth": "database",
+    "predicted": "database",
+    "confidence": 0.9714586734771729,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "database",
+        "confidence": 0.9714586734771729
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.019340528175234795
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.00261434493586421
+      }
+    ]
+  },
+  {
+    "filename": "Image_70.json",
+    "ground_truth": "database",
+    "predicted": "database",
+    "confidence": 0.9971835017204285,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "database",
+        "confidence": 0.9971835017204285
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00040042094769887626
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0002735803718678653
+      }
+    ]
+  },
+  {
+    "filename": "Image_25.json",
+    "ground_truth": "database",
+    "predicted": "database",
+    "confidence": 0.9950866103172302,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "database",
+        "confidence": 0.9950866103172302
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0012770676985383034
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0006163381040096283
+      }
+    ]
+  },
+  {
+    "filename": "Image_8.json",
+    "ground_truth": "database",
+    "predicted": "database",
+    "confidence": 0.9975112676620483,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "database",
+        "confidence": 0.9975112676620483
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0003149219846818596
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0003049157385248691
+      }
+    ]
+  },
+  {
+    "filename": "Image_31.json",
+    "ground_truth": "devops_engineer",
+    "predicted": "devops_engineer",
+    "confidence": 0.9954043626785278,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "devops_engineer",
+        "confidence": 0.9954043626785278
+      },
+      {
+        "category": "database",
+        "confidence": 0.0007687726174481213
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0005057944217696786
+      }
+    ]
+  },
+  {
+    "filename": "Image_18.json",
+    "ground_truth": "devops_engineer",
+    "predicted": "devops_engineer",
+    "confidence": 0.9954043626785278,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "devops_engineer",
+        "confidence": 0.9954043626785278
+      },
+      {
+        "category": "database",
+        "confidence": 0.0007687726174481213
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0005057944217696786
+      }
+    ]
+  },
+  {
+    "filename": "Image_28.json",
+    "ground_truth": "devops_engineer",
+    "predicted": "devops_engineer",
+    "confidence": 0.995368242263794,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "devops_engineer",
+        "confidence": 0.995368242263794
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0008682248299010098
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0005792673910036683
+      }
+    ]
+  },
+  {
+    "filename": "Image_2.json",
+    "ground_truth": "devops_engineer",
+    "predicted": "devops_engineer",
+    "confidence": 0.9913589954376221,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "devops_engineer",
+        "confidence": 0.9913589954376221
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.003007401479408145
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.0007722669397480786
+      }
+    ]
+  },
+  {
+    "filename": "Image_42.json",
+    "ground_truth": "devops_engineer",
+    "predicted": "devops_engineer",
+    "confidence": 0.9956356883049011,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "devops_engineer",
+        "confidence": 0.9956356883049011
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0012034784303978086
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0003148452960886061
+      }
+    ]
+  },
+  {
+    "filename": "Image_59.json",
+    "ground_truth": "digital_media",
+    "predicted": "digital_media",
+    "confidence": 0.9967018961906433,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "digital_media",
+        "confidence": 0.9967018961906433
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0002543512382544577
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.000236545703955926
+      }
+    ]
+  },
+  {
+    "filename": "Image_82.json",
+    "ground_truth": "digital_media",
+    "predicted": "digital_media",
+    "confidence": 0.9966272115707397,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "digital_media",
+        "confidence": 0.9966272115707397
+      },
+      {
+        "category": "arts",
+        "confidence": 0.00037512133712880313
+      },
+      {
+        "category": "finance",
+        "confidence": 0.00034764493466354907
+      }
+    ]
+  },
+  {
+    "filename": "Image_71.json",
+    "ground_truth": "digital_media",
+    "predicted": "digital_media",
+    "confidence": 0.9942901134490967,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "digital_media",
+        "confidence": 0.9942901134490967
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0007039691554382443
+      },
+      {
+        "category": "finance",
+        "confidence": 0.0005814792239107192
+      }
+    ]
+  },
+  {
+    "filename": "Image_38.json",
+    "ground_truth": "digital_media",
+    "predicted": "digital_media",
+    "confidence": 0.9960171580314636,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "digital_media",
+        "confidence": 0.9960171580314636
+      },
+      {
+        "category": "finance",
+        "confidence": 0.00039299222407862544
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0003071426472160965
+      }
+    ]
+  },
+  {
+    "filename": "Image_72.json",
+    "ground_truth": "digital_media",
+    "predicted": "digital_media",
+    "confidence": 0.9950867295265198,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "digital_media",
+        "confidence": 0.9950867295265198
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.0004436493036337197
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.00041811808478087187
+      }
+    ]
+  },
+  {
+    "filename": "Image_40.json",
+    "ground_truth": "dotnet_developer",
+    "predicted": "dotnet_developer",
+    "confidence": 0.9949671626091003,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.9949671626091003
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0006536224391311407
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.000608137808740139
+      }
+    ]
+  },
+  {
+    "filename": "Image_27.json",
+    "ground_truth": "dotnet_developer",
+    "predicted": "dotnet_developer",
+    "confidence": 0.9942895174026489,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.9942895174026489
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0011681182077154517
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.00048603469622321427
+      }
+    ]
+  },
+  {
+    "filename": "Image_67.json",
+    "ground_truth": "dotnet_developer",
+    "predicted": "dotnet_developer",
+    "confidence": 0.9974588751792908,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.9974588751792908
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.0002585240581538528
+      },
+      {
+        "category": "architects",
+        "confidence": 0.00022032763808965683
+      }
+    ]
+  },
+  {
+    "filename": "Image_32.json",
+    "ground_truth": "dotnet_developer",
+    "predicted": "dotnet_developer",
+    "confidence": 0.9977462887763977,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.9977462887763977
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.00026210761279799044
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.00016912128194235265
+      }
+    ]
+  },
+  {
+    "filename": "Image_71.json",
+    "ground_truth": "dotnet_developer",
+    "predicted": "dotnet_developer",
+    "confidence": 0.9877034425735474,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.9877034425735474
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.002380744321271777
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.001151057193055749
+      }
+    ]
+  },
+  {
+    "filename": "Image_71.json",
+    "ground_truth": "education",
+    "predicted": "education",
+    "confidence": 0.9924890995025635,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "education",
+        "confidence": 0.9924890995025635
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0013781690504401922
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.001235796371474862
+      }
+    ]
+  },
+  {
+    "filename": "Image_7.json",
+    "ground_truth": "education",
+    "predicted": "education",
+    "confidence": 0.9927750825881958,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "education",
+        "confidence": 0.9927750825881958
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0019107508705928922
+      },
+      {
+        "category": "management",
+        "confidence": 0.0011168767232447863
+      }
+    ]
+  },
+  {
+    "filename": "Image_15.json",
+    "ground_truth": "education",
+    "predicted": "education",
+    "confidence": 0.9883124232292175,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "education",
+        "confidence": 0.9883124232292175
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.002858503255993128
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.002371356822550297
+      }
+    ]
+  },
+  {
+    "filename": "Image_64.json",
+    "ground_truth": "education",
+    "predicted": "education",
+    "confidence": 0.9928931593894958,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "education",
+        "confidence": 0.9928931593894958
+      },
+      {
+        "category": "management",
+        "confidence": 0.0026604756712913513
+      },
+      {
+        "category": "database",
+        "confidence": 0.0007211096817627549
+      }
+    ]
+  },
+  {
+    "filename": "Image_69.json",
+    "ground_truth": "education",
+    "predicted": "education",
+    "confidence": 0.9784563779830933,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "education",
+        "confidence": 0.9784563779830933
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0044507551938295364
+      },
+      {
+        "category": "management",
+        "confidence": 0.0032486552372574806
+      }
+    ]
+  },
+  {
+    "filename": "Image_21.json",
+    "ground_truth": "electrical_engineering",
+    "predicted": "electrical_engineering",
+    "confidence": 0.9983327984809875,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.9983327984809875
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.00015780716785229743
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0001414784783264622
+      }
+    ]
+  },
+  {
+    "filename": "Image_53.json",
+    "ground_truth": "electrical_engineering",
+    "predicted": "electrical_engineering",
+    "confidence": 0.9948790073394775,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.9948790073394775
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.000976134673692286
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0008062228444032371
+      }
+    ]
+  },
+  {
+    "filename": "Image_69.json",
+    "ground_truth": "electrical_engineering",
+    "predicted": "electrical_engineering",
+    "confidence": 0.9877244234085083,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.9877244234085083
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.005383274983614683
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0013258019462227821
+      }
+    ]
+  },
+  {
+    "filename": "Image_27.json",
+    "ground_truth": "electrical_engineering",
+    "predicted": "electrical_engineering",
+    "confidence": 0.9983487129211426,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.9983487129211426
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.00020437384955585003
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0001844890502979979
+      }
+    ]
+  },
+  {
+    "filename": "Image_47.json",
+    "ground_truth": "electrical_engineering",
+    "predicted": "electrical_engineering",
+    "confidence": 0.997810423374176,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.997810423374176
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0003279609954915941
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.00023666904598940164
+      }
+    ]
+  },
+  {
+    "filename": "Image_52.json",
+    "ground_truth": "etl_developer",
+    "predicted": "etl_developer",
+    "confidence": 0.9952574372291565,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "etl_developer",
+        "confidence": 0.9952574372291565
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0005141280125826597
+      },
+      {
+        "category": "arts",
+        "confidence": 0.00038138142554089427
+      }
+    ]
+  },
+  {
+    "filename": "Image_40.json",
+    "ground_truth": "etl_developer",
+    "predicted": "etl_developer",
+    "confidence": 0.9947754144668579,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "etl_developer",
+        "confidence": 0.9947754144668579
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0006503715994767845
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.0004757694259751588
+      }
+    ]
+  },
+  {
+    "filename": "Image_99.json",
+    "ground_truth": "etl_developer",
+    "predicted": "etl_developer",
+    "confidence": 0.9955875873565674,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "etl_developer",
+        "confidence": 0.9955875873565674
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0004124667320866138
+      },
+      {
+        "category": "management",
+        "confidence": 0.00035738549195230007
+      }
+    ]
+  },
+  {
+    "filename": "Image_71.json",
+    "ground_truth": "etl_developer",
+    "predicted": "etl_developer",
+    "confidence": 0.994662880897522,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "etl_developer",
+        "confidence": 0.994662880897522
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0005634498666040599
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.00048404550761915743
+      }
+    ]
+  },
+  {
+    "filename": "Image_76.json",
+    "ground_truth": "etl_developer",
+    "predicted": "etl_developer",
+    "confidence": 0.9892228841781616,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "etl_developer",
+        "confidence": 0.9892228841781616
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0021123785991221666
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0012091296957805753
+      }
+    ]
+  },
+  {
+    "filename": "Image_69.json",
+    "ground_truth": "finance",
+    "predicted": "finance",
+    "confidence": 0.9974652528762817,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "finance",
+        "confidence": 0.9974652528762817
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.00038746249629184604
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.0002623138134367764
+      }
+    ]
+  },
+  {
+    "filename": "Image_28.json",
+    "ground_truth": "finance",
+    "predicted": "finance",
+    "confidence": 0.9970855116844177,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "finance",
+        "confidence": 0.9970855116844177
+      },
+      {
+        "category": "digital_media",
+        "confidence": 0.00037049519596621394
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0003579073236323893
+      }
+    ]
+  },
+  {
+    "filename": "Image_80.json",
+    "ground_truth": "finance",
+    "predicted": "finance",
+    "confidence": 0.9975138902664185,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "finance",
+        "confidence": 0.9975138902664185
+      },
+      {
+        "category": "digital_media",
+        "confidence": 0.00025873316917568445
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0002535369712859392
+      }
+    ]
+  },
+  {
+    "filename": "Image_40.json",
+    "ground_truth": "finance",
+    "predicted": "finance",
+    "confidence": 0.9897856712341309,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "finance",
+        "confidence": 0.9897856712341309
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.003510365029796958
+      },
+      {
+        "category": "hr",
+        "confidence": 0.0007016881136223674
+      }
+    ]
+  },
+  {
+    "filename": "Image_91.json",
+    "ground_truth": "finance",
+    "predicted": "finance",
+    "confidence": 0.9773764610290527,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "finance",
+        "confidence": 0.9773764610290527
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.006973372772336006
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0033933459781110287
+      }
+    ]
+  },
+  {
+    "filename": "Image_69.json",
+    "ground_truth": "food_beverages",
+    "predicted": "food_beverages",
+    "confidence": 0.9903038144111633,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "food_beverages",
+        "confidence": 0.9903038144111633
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0015667759580537677
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.0011993336956948042
+      }
+    ]
+  },
+  {
+    "filename": "Image_12.json",
+    "ground_truth": "food_beverages",
+    "predicted": "food_beverages",
+    "confidence": 0.993455708026886,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "food_beverages",
+        "confidence": 0.993455708026886
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0006844999152235687
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0006417648983187973
+      }
+    ]
+  },
+  {
+    "filename": "Image_26.json",
+    "ground_truth": "food_beverages",
+    "predicted": "food_beverages",
+    "confidence": 0.9930954575538635,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "food_beverages",
+        "confidence": 0.9930954575538635
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0006602961220778525
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0005570005741901696
+      }
+    ]
+  },
+  {
+    "filename": "Image_74.json",
+    "ground_truth": "food_beverages",
+    "predicted": "food_beverages",
+    "confidence": 0.9048058390617371,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "food_beverages",
+        "confidence": 0.9048058390617371
+      },
+      {
+        "category": "sales",
+        "confidence": 0.010759652592241764
+      },
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.010127093642950058
+      }
+    ]
+  },
+  {
+    "filename": "Image_11.json",
+    "ground_truth": "food_beverages",
+    "predicted": "food_beverages",
+    "confidence": 0.9902827739715576,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "food_beverages",
+        "confidence": 0.9902827739715576
+      },
+      {
+        "category": "accountant",
+        "confidence": 0.0018523186445236206
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0007335465052165091
+      }
+    ]
+  },
+  {
+    "filename": "Image_5.json",
+    "ground_truth": "health_fitness",
+    "predicted": "health_fitness",
+    "confidence": 0.9934166669845581,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "health_fitness",
+        "confidence": 0.9934166669845581
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0018057399429380894
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0005196569836698472
+      }
+    ]
+  },
+  {
+    "filename": "Image_70.json",
+    "ground_truth": "health_fitness",
+    "predicted": "health_fitness",
+    "confidence": 0.9941900968551636,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "health_fitness",
+        "confidence": 0.9941900968551636
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0011703494237735868
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0007543053361587226
+      }
+    ]
+  },
+  {
+    "filename": "Image_43.json",
+    "ground_truth": "health_fitness",
+    "predicted": "health_fitness",
+    "confidence": 0.9859203696250916,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "health_fitness",
+        "confidence": 0.9859203696250916
+      },
+      {
+        "category": "arts",
+        "confidence": 0.001596147776581347
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0014935650397092104
+      }
+    ]
+  },
+  {
+    "filename": "Image_17.json",
+    "ground_truth": "health_fitness",
+    "predicted": "health_fitness",
+    "confidence": 0.981633186340332,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "health_fitness",
+        "confidence": 0.981633186340332
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.005795690696686506
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0034681297838687897
+      }
+    ]
+  },
+  {
+    "filename": "Image_37.json",
+    "ground_truth": "health_fitness",
+    "predicted": "health_fitness",
+    "confidence": 0.9914448857307434,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "health_fitness",
+        "confidence": 0.9914448857307434
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0011168388882651925
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0008609391516074538
+      }
+    ]
+  },
+  {
+    "filename": "Image_38.json",
+    "ground_truth": "hr",
+    "predicted": "hr",
+    "confidence": 0.9974162578582764,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "hr",
+        "confidence": 0.9974162578582764
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0002562032314017415
+      },
+      {
+        "category": "building_construction",
+        "confidence": 0.0001819211320253089
+      }
+    ]
+  },
+  {
+    "filename": "Image_5.json",
+    "ground_truth": "hr",
+    "predicted": "hr",
+    "confidence": 0.9904166460037231,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "hr",
+        "confidence": 0.9904166460037231
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.0014957060338929296
+      },
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.0014134979574009776
+      }
+    ]
+  },
+  {
+    "filename": "Image_21.json",
+    "ground_truth": "hr",
+    "predicted": "hr",
+    "confidence": 0.9960426092147827,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "hr",
+        "confidence": 0.9960426092147827
+      },
+      {
+        "category": "management",
+        "confidence": 0.000748326419852674
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00041733120451681316
+      }
+    ]
+  },
+  {
+    "filename": "Image_13.json",
+    "ground_truth": "hr",
+    "predicted": "hr",
+    "confidence": 0.9969616532325745,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "hr",
+        "confidence": 0.9969616532325745
+      },
+      {
+        "category": "management",
+        "confidence": 0.0007335947011597455
+      },
+      {
+        "category": "building_construction",
+        "confidence": 0.00024570306413806975
+      }
+    ]
+  },
+  {
+    "filename": "Image_43.json",
+    "ground_truth": "hr",
+    "predicted": "hr",
+    "confidence": 0.987296462059021,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "hr",
+        "confidence": 0.987296462059021
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.005792160984128714
+      },
+      {
+        "category": "finance",
+        "confidence": 0.0007583614788018167
+      }
+    ]
+  },
+  {
+    "filename": "Image_61.json",
+    "ground_truth": "information_technology",
+    "predicted": "information_technology",
+    "confidence": 0.9946163296699524,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "information_technology",
+        "confidence": 0.9946163296699524
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.0008291453123092651
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0005087757599540055
+      }
+    ]
+  },
+  {
+    "filename": "Image_49.json",
+    "ground_truth": "information_technology",
+    "predicted": "information_technology",
+    "confidence": 0.9968903660774231,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "information_technology",
+        "confidence": 0.9968903660774231
+      },
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.0005226674838922918
+      },
+      {
+        "category": "architects",
+        "confidence": 0.00047690505743958056
+      }
+    ]
+  },
+  {
+    "filename": "Image_91.json",
+    "ground_truth": "information_technology",
+    "predicted": "information_technology",
+    "confidence": 0.9956199526786804,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "information_technology",
+        "confidence": 0.9956199526786804
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.001223898958414793
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.00036790137528441846
+      }
+    ]
+  },
+  {
+    "filename": "Image_57.json",
+    "ground_truth": "information_technology",
+    "predicted": "information_technology",
+    "confidence": 0.9933900833129883,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "information_technology",
+        "confidence": 0.9933900833129883
+      },
+      {
+        "category": "database",
+        "confidence": 0.000778463261667639
+      },
+      {
+        "category": "architects",
+        "confidence": 0.0007265693857334554
+      }
+    ]
+  },
+  {
+    "filename": "Image_21.json",
+    "ground_truth": "information_technology",
+    "predicted": "advocate",
+    "confidence": 0.26730120182037354,
+    "correct": false,
+    "top_3_predictions": [
+      {
+        "category": "advocate",
+        "confidence": 0.26730120182037354
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.18528105318546295
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.18405599892139435
+      }
+    ]
+  },
+  {
+    "filename": "Image_30.json",
+    "ground_truth": "java_developer",
+    "predicted": "java_developer",
+    "confidence": 0.9882254600524902,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "java_developer",
+        "confidence": 0.9882254600524902
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.0038564656861126423
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0016144023975357413
+      }
+    ]
+  },
+  {
+    "filename": "Image_2.json",
+    "ground_truth": "java_developer",
+    "predicted": "java_developer",
+    "confidence": 0.8263822793960571,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "java_developer",
+        "confidence": 0.8263822793960571
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.10916192084550858
+      },
+      {
+        "category": "web_designing",
+        "confidence": 0.021924590691924095
+      }
+    ]
+  },
+  {
+    "filename": "Image_3.json",
+    "ground_truth": "java_developer",
+    "predicted": "java_developer",
+    "confidence": 0.9902465343475342,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "java_developer",
+        "confidence": 0.9902465343475342
+      },
+      {
+        "category": "architects",
+        "confidence": 0.001313798245973885
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0012479220749810338
+      }
+    ]
+  },
+  {
+    "filename": "Image_51.json",
+    "ground_truth": "java_developer",
+    "predicted": "java_developer",
+    "confidence": 0.991156816482544,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "java_developer",
+        "confidence": 0.991156816482544
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0015841079875826836
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0009311353205703199
+      }
+    ]
+  },
+  {
+    "filename": "Image_50.json",
+    "ground_truth": "java_developer",
+    "predicted": "java_developer",
+    "confidence": 0.9938965439796448,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "java_developer",
+        "confidence": 0.9938965439796448
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0010831524850800633
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0006596371531486511
+      }
+    ]
+  },
+  {
+    "filename": "Image_35.json",
+    "ground_truth": "management",
+    "predicted": "management",
+    "confidence": 0.6278854012489319,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.6278854012489319
+      },
+      {
+        "category": "education",
+        "confidence": 0.0795583501458168
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.04538631811738014
+      }
+    ]
+  },
+  {
+    "filename": "Image_72.json",
+    "ground_truth": "management",
+    "predicted": "management",
+    "confidence": 0.997784435749054,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.997784435749054
+      },
+      {
+        "category": "finance",
+        "confidence": 0.0006599525804631412
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.00024787348229438066
+      }
+    ]
+  },
+  {
+    "filename": "Image_50.json",
+    "ground_truth": "management",
+    "predicted": "management",
+    "confidence": 0.7553520798683167,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.7553520798683167
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.1852990686893463
+      },
+      {
+        "category": "sales",
+        "confidence": 0.00917565543204546
+      }
+    ]
+  },
+  {
+    "filename": "Image_49.json",
+    "ground_truth": "management",
+    "predicted": "management",
+    "confidence": 0.9988921284675598,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.9988921284675598
+      },
+      {
+        "category": "testing",
+        "confidence": 0.00014097211533226073
+      },
+      {
+        "category": "education",
+        "confidence": 9.264639083994552e-05
+      }
+    ]
+  },
+  {
+    "filename": "Image_44.json",
+    "ground_truth": "management",
+    "predicted": "management",
+    "confidence": 0.9977192282676697,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "management",
+        "confidence": 0.9977192282676697
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00042123443563468754
+      },
+      {
+        "category": "education",
+        "confidence": 0.00033555919071659446
+      }
+    ]
+  },
+  {
+    "filename": "Image_115.json",
+    "ground_truth": "mechanical_engineer",
+    "predicted": "mechanical_engineer",
+    "confidence": 0.99540776014328,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.99540776014328
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.001343005453236401
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.00026113740750588477
+      }
+    ]
+  },
+  {
+    "filename": "Image_109.json",
+    "ground_truth": "mechanical_engineer",
+    "predicted": "mechanical_engineer",
+    "confidence": 0.9960046410560608,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.9960046410560608
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0008175025577656925
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.00041139411041513085
+      }
+    ]
+  },
+  {
+    "filename": "Image_138.json",
+    "ground_truth": "mechanical_engineer",
+    "predicted": "mechanical_engineer",
+    "confidence": 0.9960065484046936,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.9960065484046936
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0009517061407677829
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00045244835200719535
+      }
+    ]
+  },
+  {
+    "filename": "Image_137.json",
+    "ground_truth": "mechanical_engineer",
+    "predicted": "mechanical_engineer",
+    "confidence": 0.9948348999023438,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.9948348999023438
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.0005568611668422818
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.00046825603931210935
+      }
+    ]
+  },
+  {
+    "filename": "Image_104.json",
+    "ground_truth": "mechanical_engineer",
+    "predicted": "mechanical_engineer",
+    "confidence": 0.9963781237602234,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "mechanical_engineer",
+        "confidence": 0.9963781237602234
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00038401855272240937
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.00037990816053934395
+      }
+    ]
+  },
+  {
+    "filename": "Image_9.json",
+    "ground_truth": "network_security_engineer",
+    "predicted": "network_security_engineer",
+    "confidence": 0.9945489764213562,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.9945489764213562
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0009251672308892012
+      },
+      {
+        "category": "database",
+        "confidence": 0.0008094864897429943
+      }
+    ]
+  },
+  {
+    "filename": "Image_16.json",
+    "ground_truth": "network_security_engineer",
+    "predicted": "network_security_engineer",
+    "confidence": 0.9980117082595825,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.9980117082595825
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0002086847962345928
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.00017713315901346505
+      }
+    ]
+  },
+  {
+    "filename": "Image_98.json",
+    "ground_truth": "network_security_engineer",
+    "predicted": "network_security_engineer",
+    "confidence": 0.9918787479400635,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.9918787479400635
+      },
+      {
+        "category": "testing",
+        "confidence": 0.001960247755050659
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0010903035290539265
+      }
+    ]
+  },
+  {
+    "filename": "Image_2.json",
+    "ground_truth": "network_security_engineer",
+    "predicted": "network_security_engineer",
+    "confidence": 0.9781007766723633,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.9781007766723633
+      },
+      {
+        "category": "electrical_engineering",
+        "confidence": 0.005433442071080208
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.004136155359447002
+      }
+    ]
+  },
+  {
+    "filename": "Image_24.json",
+    "ground_truth": "network_security_engineer",
+    "predicted": "network_security_engineer",
+    "confidence": 0.995764970779419,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "network_security_engineer",
+        "confidence": 0.995764970779419
+      },
+      {
+        "category": "database",
+        "confidence": 0.00039509552880190313
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0003545043000485748
+      }
+    ]
+  },
+  {
+    "filename": "Image_58.json",
+    "ground_truth": "operations_manager",
+    "predicted": "operations_manager",
+    "confidence": 0.9955463409423828,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "operations_manager",
+        "confidence": 0.9955463409423828
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.0008272071718238294
+      },
+      {
+        "category": "information_technology",
+        "confidence": 0.0007946324185468256
+      }
+    ]
+  },
+  {
+    "filename": "Image_20.json",
+    "ground_truth": "operations_manager",
+    "predicted": "operations_manager",
+    "confidence": 0.9905288815498352,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "operations_manager",
+        "confidence": 0.9905288815498352
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0012812260538339615
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0011680190218612552
+      }
+    ]
+  },
+  {
+    "filename": "Image_61.json",
+    "ground_truth": "operations_manager",
+    "predicted": "operations_manager",
+    "confidence": 0.9955440163612366,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "operations_manager",
+        "confidence": 0.9955440163612366
+      },
+      {
+        "category": "health_fitness",
+        "confidence": 0.0005619876319542527
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.00041925875120796263
+      }
+    ]
+  },
+  {
+    "filename": "Image_42.json",
+    "ground_truth": "operations_manager",
+    "predicted": "operations_manager",
+    "confidence": 0.99849534034729,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "operations_manager",
+        "confidence": 0.99849534034729
+      },
+      {
+        "category": "business_analyst",
+        "confidence": 0.00011921169061679393
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.00011450402962509543
+      }
+    ]
+  },
+  {
+    "filename": "Image_56.json",
+    "ground_truth": "operations_manager",
+    "predicted": "operations_manager",
+    "confidence": 0.9741950035095215,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "operations_manager",
+        "confidence": 0.9741950035095215
+      },
+      {
+        "category": "pmo",
+        "confidence": 0.004037145990878344
+      },
+      {
+        "category": "management",
+        "confidence": 0.002682762686163187
+      }
+    ]
+  },
+  {
+    "filename": "Image_15.json",
+    "ground_truth": "pmo",
+    "predicted": "pmo",
+    "confidence": 0.9943048357963562,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "pmo",
+        "confidence": 0.9943048357963562
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.001289624604396522
+      },
+      {
+        "category": "management",
+        "confidence": 0.0006648504640907049
+      }
+    ]
+  },
+  {
+    "filename": "Image_47.json",
+    "ground_truth": "pmo",
+    "predicted": "pmo",
+    "confidence": 0.9968675971031189,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "pmo",
+        "confidence": 0.9968675971031189
+      },
+      {
+        "category": "arts",
+        "confidence": 0.0006486159400083125
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0002945598098449409
+      }
+    ]
+  },
+  {
+    "filename": "Image_75.json",
+    "ground_truth": "pmo",
+    "predicted": "pmo",
+    "confidence": 0.9973360896110535,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "pmo",
+        "confidence": 0.9973360896110535
+      },
+      {
+        "category": "finance",
+        "confidence": 0.0004688523767981678
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0002567062620073557
+      }
+    ]
+  },
+  {
+    "filename": "Image_51.json",
+    "ground_truth": "pmo",
+    "predicted": "pmo",
+    "confidence": 0.9978219270706177,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "pmo",
+        "confidence": 0.9978219270706177
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0003161329950671643
+      },
+      {
+        "category": "database",
+        "confidence": 0.00016297890397254378
+      }
+    ]
+  },
+  {
+    "filename": "Image_66.json",
+    "ground_truth": "pmo",
+    "predicted": "pmo",
+    "confidence": 0.995923638343811,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "pmo",
+        "confidence": 0.995923638343811
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.00034479895839467645
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.00030249921837821603
+      }
+    ]
+  },
+  {
+    "filename": "Image_52.json",
+    "ground_truth": "public_relations",
+    "predicted": "public_relations",
+    "confidence": 0.9864522218704224,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "public_relations",
+        "confidence": 0.9864522218704224
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0036422130651772022
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0013869974063709378
+      }
+    ]
+  },
+  {
+    "filename": "Image_10.json",
+    "ground_truth": "public_relations",
+    "predicted": "public_relations",
+    "confidence": 0.9900396466255188,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "public_relations",
+        "confidence": 0.9900396466255188
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.00132461148314178
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.0009349111351184547
+      }
+    ]
+  },
+  {
+    "filename": "Image_29.json",
+    "ground_truth": "public_relations",
+    "predicted": "public_relations",
+    "confidence": 0.9893181920051575,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "public_relations",
+        "confidence": 0.9893181920051575
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0021786242723464966
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0010557940695434809
+      }
+    ]
+  },
+  {
+    "filename": "Image_54.json",
+    "ground_truth": "public_relations",
+    "predicted": "public_relations",
+    "confidence": 0.9847769737243652,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "public_relations",
+        "confidence": 0.9847769737243652
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.001793201663531363
+      },
+      {
+        "category": "operations_manager",
+        "confidence": 0.0015877519035711884
+      }
+    ]
+  },
+  {
+    "filename": "Image_67.json",
+    "ground_truth": "public_relations",
+    "predicted": "public_relations",
+    "confidence": 0.9905601143836975,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "public_relations",
+        "confidence": 0.9905601143836975
+      },
+      {
+        "category": "agricultural",
+        "confidence": 0.0023834153544157743
+      },
+      {
+        "category": "sales",
+        "confidence": 0.001381796202622354
+      }
+    ]
+  },
+  {
+    "filename": "Image_19.json",
+    "ground_truth": "python_developer",
+    "predicted": "python_developer",
+    "confidence": 0.9967417120933533,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9967417120933533
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0003689776931423694
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0003476780839264393
+      }
+    ]
+  },
+  {
+    "filename": "Image_34.json",
+    "ground_truth": "python_developer",
+    "predicted": "python_developer",
+    "confidence": 0.9963663816452026,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9963663816452026
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0005055464571341872
+      },
+      {
+        "category": "architects",
+        "confidence": 0.000500149151775986
+      }
+    ]
+  },
+  {
+    "filename": "Image_49.json",
+    "ground_truth": "python_developer",
+    "predicted": "python_developer",
+    "confidence": 0.9963046312332153,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9963046312332153
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0004541006055660546
+      },
+      {
+        "category": "finance",
+        "confidence": 0.00035430831485427916
+      }
+    ]
+  },
+  {
+    "filename": "Image_22.json",
+    "ground_truth": "python_developer",
+    "predicted": "python_developer",
+    "confidence": 0.9876888394355774,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9876888394355774
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.004263666924089193
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.0022871210239827633
+      }
+    ]
+  },
+  {
+    "filename": "Image_50.json",
+    "ground_truth": "python_developer",
+    "predicted": "python_developer",
+    "confidence": 0.9974597096443176,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "python_developer",
+        "confidence": 0.9974597096443176
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0003101956972386688
+      },
+      {
+        "category": "civil_engineer",
+        "confidence": 0.00019331077055539936
+      }
+    ]
+  },
+  {
+    "filename": "Image_1.json",
+    "ground_truth": "sales",
+    "predicted": "sales",
+    "confidence": 0.9975932240486145,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sales",
+        "confidence": 0.9975932240486145
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.00031267310259863734
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.00019476644229143858
+      }
+    ]
+  },
+  {
+    "filename": "Image_38.json",
+    "ground_truth": "sales",
+    "predicted": "sales",
+    "confidence": 0.9952040910720825,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sales",
+        "confidence": 0.9952040910720825
+      },
+      {
+        "category": "aviation",
+        "confidence": 0.0010643405839800835
+      },
+      {
+        "category": "management",
+        "confidence": 0.0007584644481539726
+      }
+    ]
+  },
+  {
+    "filename": "Image_123.json",
+    "ground_truth": "sales",
+    "predicted": "sales",
+    "confidence": 0.9899439811706543,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sales",
+        "confidence": 0.9899439811706543
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0012795691145583987
+      },
+      {
+        "category": "operations_manager",
+        "confidence": 0.0010437712771818042
+      }
+    ]
+  },
+  {
+    "filename": "Image_21.json",
+    "ground_truth": "sales",
+    "predicted": "sales",
+    "confidence": 0.9927527904510498,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sales",
+        "confidence": 0.9927527904510498
+      },
+      {
+        "category": "management",
+        "confidence": 0.0021699981298297644
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0014590939972549677
+      }
+    ]
+  },
+  {
+    "filename": "Image_4.json",
+    "ground_truth": "sales",
+    "predicted": "sales",
+    "confidence": 0.9963249564170837,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sales",
+        "confidence": 0.9963249564170837
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0005372012965381145
+      },
+      {
+        "category": "management",
+        "confidence": 0.000479071750305593
+      }
+    ]
+  },
+  {
+    "filename": "Image_27.json",
+    "ground_truth": "sap_developer",
+    "predicted": "sap_developer",
+    "confidence": 0.9970160722732544,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sap_developer",
+        "confidence": 0.9970160722732544
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0005023248959332705
+      },
+      {
+        "category": "food_beverages",
+        "confidence": 0.00029155908850952983
+      }
+    ]
+  },
+  {
+    "filename": "Image_61.json",
+    "ground_truth": "sap_developer",
+    "predicted": "sap_developer",
+    "confidence": 0.9913824200630188,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sap_developer",
+        "confidence": 0.9913824200630188
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0016339465510100126
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0012163217179477215
+      }
+    ]
+  },
+  {
+    "filename": "Image_2.json",
+    "ground_truth": "sap_developer",
+    "predicted": "sap_developer",
+    "confidence": 0.9907016754150391,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sap_developer",
+        "confidence": 0.9907016754150391
+      },
+      {
+        "category": "sales",
+        "confidence": 0.0011099750408902764
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0009886804036796093
+      }
+    ]
+  },
+  {
+    "filename": "Image_95.json",
+    "ground_truth": "sap_developer",
+    "predicted": "sap_developer",
+    "confidence": 0.9953964352607727,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sap_developer",
+        "confidence": 0.9953964352607727
+      },
+      {
+        "category": "sql_developer",
+        "confidence": 0.0005651299143210053
+      },
+      {
+        "category": "python_developer",
+        "confidence": 0.0005464742425829172
+      }
+    ]
+  },
+  {
+    "filename": "Image_76.json",
+    "ground_truth": "sap_developer",
+    "predicted": "sap_developer",
+    "confidence": 0.9957923889160156,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sap_developer",
+        "confidence": 0.9957923889160156
+      },
+      {
+        "category": "consultant",
+        "confidence": 0.0003707414725795388
+      },
+      {
+        "category": "food_beverages",
+        "confidence": 0.00036791738239116967
+      }
+    ]
+  },
+  {
+    "filename": "Image_31.json",
+    "ground_truth": "sql_developer",
+    "predicted": "sql_developer",
+    "confidence": 0.9942699670791626,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sql_developer",
+        "confidence": 0.9942699670791626
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.001057433313690126
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00105485029052943
+      }
+    ]
+  },
+  {
+    "filename": "Image_53.json",
+    "ground_truth": "sql_developer",
+    "predicted": "sql_developer",
+    "confidence": 0.9969336986541748,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sql_developer",
+        "confidence": 0.9969336986541748
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.000537346990313381
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.00041037853225134313
+      }
+    ]
+  },
+  {
+    "filename": "Image_46.json",
+    "ground_truth": "sql_developer",
+    "predicted": "sql_developer",
+    "confidence": 0.979726254940033,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sql_developer",
+        "confidence": 0.979726254940033
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0052517433650791645
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0034227746073156595
+      }
+    ]
+  },
+  {
+    "filename": "Image_51.json",
+    "ground_truth": "sql_developer",
+    "predicted": "sql_developer",
+    "confidence": 0.994929850101471,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sql_developer",
+        "confidence": 0.994929850101471
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0012041275622323155
+      },
+      {
+        "category": "etl_developer",
+        "confidence": 0.0011259026359766722
+      }
+    ]
+  },
+  {
+    "filename": "Image_25.json",
+    "ground_truth": "sql_developer",
+    "predicted": "sql_developer",
+    "confidence": 0.995658278465271,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "sql_developer",
+        "confidence": 0.995658278465271
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0007527117268182337
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0006359611288644373
+      }
+    ]
+  },
+  {
+    "filename": "Image_24.json",
+    "ground_truth": "testing",
+    "predicted": "testing",
+    "confidence": 0.9973387122154236,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.9973387122154236
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00031292415224015713
+      },
+      {
+        "category": "data_science",
+        "confidence": 0.00026157262618653476
+      }
+    ]
+  },
+  {
+    "filename": "Image_4.json",
+    "ground_truth": "testing",
+    "predicted": "testing",
+    "confidence": 0.996783971786499,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.996783971786499
+      },
+      {
+        "category": "health_fitness",
+        "confidence": 0.00045678915921598673
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00032583196298219264
+      }
+    ]
+  },
+  {
+    "filename": "Image_74.json",
+    "ground_truth": "testing",
+    "predicted": "testing",
+    "confidence": 0.9948270916938782,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.9948270916938782
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.0009214423480443656
+      },
+      {
+        "category": "sap_developer",
+        "confidence": 0.0009077524882741272
+      }
+    ]
+  },
+  {
+    "filename": "Image_25.json",
+    "ground_truth": "testing",
+    "predicted": "testing",
+    "confidence": 0.9968740940093994,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.9968740940093994
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.0005611174274235964
+      },
+      {
+        "category": "management",
+        "confidence": 0.00032521755201742053
+      }
+    ]
+  },
+  {
+    "filename": "Image_58.json",
+    "ground_truth": "testing",
+    "predicted": "testing",
+    "confidence": 0.9967690706253052,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "testing",
+        "confidence": 0.9967690706253052
+      },
+      {
+        "category": "public_relations",
+        "confidence": 0.0004967606510035694
+      },
+      {
+        "category": "management",
+        "confidence": 0.0003393344522919506
+      }
+    ]
+  },
+  {
+    "filename": "Image_7.json",
+    "ground_truth": "web_designing",
+    "predicted": "web_designing",
+    "confidence": 0.9959791898727417,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "web_designing",
+        "confidence": 0.9959791898727417
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0009762461995705962
+      },
+      {
+        "category": "java_developer",
+        "confidence": 0.00040333595825359225
+      }
+    ]
+  },
+  {
+    "filename": "Image_43.json",
+    "ground_truth": "web_designing",
+    "predicted": "web_designing",
+    "confidence": 0.996331512928009,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "web_designing",
+        "confidence": 0.996331512928009
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.0005999900749884546
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0004012995050288737
+      }
+    ]
+  },
+  {
+    "filename": "Image_97.json",
+    "ground_truth": "web_designing",
+    "predicted": "web_designing",
+    "confidence": 0.9970622658729553,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "web_designing",
+        "confidence": 0.9970622658729553
+      },
+      {
+        "category": "advocate",
+        "confidence": 0.00029872110462747514
+      },
+      {
+        "category": "dotnet_developer",
+        "confidence": 0.0002908571914304048
+      }
+    ]
+  },
+  {
+    "filename": "Image_1.json",
+    "ground_truth": "web_designing",
+    "predicted": "web_designing",
+    "confidence": 0.9958385229110718,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "web_designing",
+        "confidence": 0.9958385229110718
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0008818580536171794
+      },
+      {
+        "category": "testing",
+        "confidence": 0.0003639519272837788
+      }
+    ]
+  },
+  {
+    "filename": "Image_5.json",
+    "ground_truth": "web_designing",
+    "predicted": "web_designing",
+    "confidence": 0.9950189590454102,
+    "correct": true,
+    "top_3_predictions": [
+      {
+        "category": "web_designing",
+        "confidence": 0.9950189590454102
+      },
+      {
+        "category": "apparel",
+        "confidence": 0.0007105463300831616
+      },
+      {
+        "category": "devops_engineer",
+        "confidence": 0.00037604550016112626
+      }
+    ]
+  }
+]

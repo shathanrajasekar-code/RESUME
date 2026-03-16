@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: python_dev_resume.png
+================================================================================
+Predicted: python_developer (Confidence: 0.9974)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: first last python developer certified python developer offering years of extensive experience and ex...
+   Top words:
+      - python: 0.1934
+      - python: 0.1759
+      - developer: 0.1345
+      - developer: 0.1139
+      - python: 0.1077

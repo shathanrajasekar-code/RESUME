@@ -1,0 +1,16 @@
+================================================================================
+ATTENTION VISUALIZATION: python_resume.png
+================================================================================
+Predicted: python_developer (Confidence: 0.9979)
+
+Sentence Attention (top 5 most important sentences):
+--------------------------------------------------------------------------------
+
+1. Sentence 1 [Attention: 1.0000]
+   Text: kennedy klekamp python developer profile python developer with year of experience in designing devel...
+   Top words:
+      - python: 0.2587
+      - developer: 0.1947
+      - python: 0.1861
+      - python: 0.1101
+      - developer: 0.1098
